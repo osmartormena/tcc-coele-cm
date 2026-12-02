@@ -109,7 +109,7 @@
 }
 %---
 % Citações e Referências (5.5 NBR 14724:2011 + NBR 6023:2018)
-\DeclareOption{alf}{\PassOptionsToPackage{style=abnt}{biblatex}}
+\DeclareOption{alf}{\PassOptionsToPackage{style=abnt}{biblatex}} %extrayear
 \DeclareOption{num}{\PassOptionsToPackage{style=abnt-numeric}{biblatex}}
 \ProcessOptions\relax
 \RequirePackage{biblatex}
